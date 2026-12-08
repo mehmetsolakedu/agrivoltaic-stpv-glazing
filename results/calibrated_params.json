@@ -1,0 +1,36 @@
+{
+  "arch_a_asi_h": {
+    "name": "arch_a_asi_h",
+    "collection_mode": "hecht",
+    "eta_0": 0.92,
+    "L_char_nm": 1500.0,
+    "j0_mA_cm2": 3.1e-09,
+    "n_ideality": 1.6,
+    "rs0_ohm_cm2": 2.5,
+    "rho_act_ohm_cm": 80000.0,
+    "rsh_inf_ohm_cm2": 1500.0,
+    "d_pin_nm": 30.0,
+    "strip_width_cm": 0.5,
+    "metal_type": "ag",
+    "tco_rho_ohm_m": 2.13e-06,
+    "temp_K": 298.15,
+    "p_in_mW_cm2": 100.037
+  },
+  "arch_b_ptb7_pc71bm": {
+    "name": "arch_b_ptb7_pc71bm",
+    "collection_mode": "bhj",
+    "eta_0": 0.900195039367735,
+    "L_char_nm": 260.0,
+    "j0_mA_cm2": 3.306174459648689e-08,
+    "n_ideality": 1.4018076205263712,
+    "rs0_ohm_cm2": 7.20183150885802,
+    "rho_act_ohm_cm": 60000.0,
+    "rsh_inf_ohm_cm2": 850.0,
+    "d_pin_nm": 30.0,
+    "strip_width_cm": 0.5,
+    "metal_type": "ag",
+    "tco_rho_ohm_m": 2.13e-06,
+    "temp_K": 298.15,
+    "p_in_mW_cm2": 100.037
+  }
+}

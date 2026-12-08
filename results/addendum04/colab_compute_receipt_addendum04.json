@@ -1,0 +1,27 @@
+{
+  "run_id": "ADDENDUM_04_PANEL_HARDENING_FULL",
+  "date_utc": "2026-12-08",
+  "colab_session_name": "a4cpu",
+  "colab_hardware_allocated": "CPU High-RAM (8 vCPUs, 50 GiB RAM, Linux 6.6.159+ x86_64)",
+  "gpu_tiers_attempted_note": "H100, A100, L4, G4, and T4 --high-mem returned transient HTTP 503 capacity errors on Colab /tun/m/assign at run time; CPU High-RAM (8 vCPUs, 50 GiB RAM) allocated immediately with 200 OK.",
+  "script": "agrivoltaic_stpv/scripts/09_addendum04_panel_hardening.py",
+  "command": "python3 /content/agrivoltaic_stpv/scripts/09_addendum04_panel_hardening.py --full --workers 8",
+  "wall_clock_seconds": 3002.9,
+  "module_timings_seconds": {
+    "A4_1_thermal_and_glass": 0.42,
+    "A4_2_laminated_and_drude": 304.07,
+    "A4_3_unconfounded_benchmark": 1215.08,
+    "A4_4_upscaling_gff_bounds": 65.16,
+    "A4_5_agronomic_and_cie": 46.54,
+    "A4_6_reconciliation_robust": 1371.63
+  },
+  "compute_units_before": 2533.20,
+  "compute_units_after": 2532.98,
+  "compute_units_consumed": 0.22,
+  "teardown_verified": true,
+  "active_assignments_after_teardown": 0,
+  "usage_rate_after_teardown": "0.00/hr",
+  "output_archive_extracted_to": "agrivoltaic_stpv/results/addendum04/",
+  "n_csv_files": 22,
+  "summary_json": "agrivoltaic_stpv/results/addendum04/addendum04_summary.json"
+}
